@@ -100,12 +100,20 @@
 ## 리포지토리 구조
 
 ```
-.
-├─ docs/                  # 이미지·시나리오·발표 자료(추가 예정)
-├─ research/              # 데이터·전처리·분석 노트(요약)
-├─ product/               # IA, 와이어프레임, UX 문서
-├─ roadmap/               # 마일스톤, KPI 대시보드 정의
-└─ README.md              # 본 문서
+├── *.ipynb # 코드 파일
+├── PPT/                      # 문서 및 발표자료
+│   ├── 1반_2팀_CX_프로젝트.pdf
+│   ├── zidd_발표.pdf
+│   └── personas.png
+├── data/                     # 데이터 관련
+|   ├── *.csv
+│   ├── Actor 별 원문 파일/      
+│   │   ├── *.csv
+│   ├── Cluster 별 TF-IDF/   
+│   │   ├── *.csv
+│   ├── Idavis/            
+│   │   ├── *.html
+ 
 ```
 
 
