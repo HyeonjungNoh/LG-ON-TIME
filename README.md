@@ -2,13 +2,8 @@
 
 > 매일의 루틴으로 도전을 이어가는 액티브 시니어 맞춤 루틴·챌린지 플랫폼
 
-<p align="center">
-  <img src="docs/cover.png" alt="LG ON-TIME mock" width="720" />
-</p>
+<img width="676" height="381" alt="image" src="https://github.com/user-attachments/assets/369805e9-0444-4e0e-8a4d-fe1104bbbfb7" />
 
-![status-badge](https://img.shields.io/badge/status-draft-lightgrey)
-![made-by](https://img.shields.io/badge/made%20by-투더문%20\(Two%20the%20Moon\)-8a2be2)
-![domain](https://img.shields.io/badge/domain-CX%20%7C%20Active%20Senior-blue)
 
 ---
 
